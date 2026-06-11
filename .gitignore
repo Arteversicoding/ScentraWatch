@@ -1,0 +1,33 @@
+# ===== Arduino build artifacts =====
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# ===== Library Arduino vendored (pihak ketiga, bukan kode kita; puluhan MB) =====
+# mengecualikan folder "libraries" di mana pun (ScentraVN-Serenity, _arsip, dll)
+**/libraries/
+
+# ===== Web frontend punya repo GitHub SENDIRI (Mostoples/ScentraVN-Serenity) =====
+ScentraVN-Serenity/
+
+# ===== Arsip lama (kode/percobaan lama, bikin repo bengkak) =====
+_arsip/
+
+# ===== Backup & temp sesi debug =====
+*.bak
+_detect_ports.ps1
+_read_serial.ps1
+
+# ===== File diagnostik sementara (sesi debug serial) =====
+_capture_serial.ps1
+_c3_serial.txt
+_c3_err.txt
+
+# ===== OS / editor =====
+Thumbs.db
+.DS_Store
+*.tmp
